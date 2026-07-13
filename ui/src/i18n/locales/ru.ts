@@ -386,7 +386,6 @@ export const ru: TranslationMap = {
   },
   worktrees: {
     newWorktree: "Новое рабочее дерево",
-    owner: "Владелец",
     ownerManual: "Вручную",
     ownerSession: "Сеанс",
     ownerWorkboard: "Рабочая доска",
@@ -407,10 +406,7 @@ export const ru: TranslationMap = {
     cleanupSaveFailed: "Не удалось сохранить ограничения очистки.",
     name: "Имя",
     repo: "Репозиторий",
-    branch: "Ветка",
-    status: "Статус",
     lastActive: "Последняя активность",
-    actions: "Действия",
     empty: "Нет управляемых рабочих деревьев.",
     restorable: "Доступно для восстановления",
     restore: "Восстановить",

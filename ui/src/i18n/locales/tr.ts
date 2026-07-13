@@ -385,7 +385,6 @@ export const tr: TranslationMap = {
   },
   worktrees: {
     newWorktree: "Yeni worktree",
-    owner: "Sahip",
     ownerManual: "Manuel",
     ownerSession: "Oturum",
     ownerWorkboard: "Workboard",
@@ -406,10 +405,7 @@ export const tr: TranslationMap = {
     cleanupSaveFailed: "Temizleme sınırları kaydedilemedi.",
     name: "Ad",
     repo: "Depo",
-    branch: "Dal",
-    status: "Durum",
     lastActive: "Son etkinlik",
-    actions: "Eylemler",
     empty: "Yönetilen worktree yok.",
     restorable: "Geri yüklenebilir",
     restore: "Geri yükle",

@@ -379,7 +379,6 @@ export const th: TranslationMap = {
   },
   worktrees: {
     newWorktree: "Worktree ใหม่",
-    owner: "เจ้าของ",
     ownerManual: "กำหนดเอง",
     ownerSession: "เซสชัน",
     ownerWorkboard: "Workboard",
@@ -400,10 +399,7 @@ export const th: TranslationMap = {
     cleanupSaveFailed: "บันทึกขีดจำกัดการล้างข้อมูลไม่สำเร็จ",
     name: "ชื่อ",
     repo: "คลัง",
-    branch: "บรานช์",
-    status: "สถานะ",
     lastActive: "ใช้งานล่าสุด",
-    actions: "การดำเนินการ",
     empty: "ไม่มี worktrees ที่จัดการ",
     restorable: "กู้คืนได้",
     restore: "กู้คืน",

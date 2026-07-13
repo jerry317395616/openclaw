@@ -379,7 +379,6 @@ export const zh_TW: TranslationMap = {
   },
   worktrees: {
     newWorktree: "新增 worktree",
-    owner: "擁有者",
     ownerManual: "手動",
     ownerSession: "工作階段",
     ownerWorkboard: "Workboard",
@@ -398,10 +397,7 @@ export const zh_TW: TranslationMap = {
     cleanupSaveFailed: "無法儲存清理限制。",
     name: "名稱",
     repo: "儲存庫",
-    branch: "分支",
-    status: "狀態",
     lastActive: "上次活動",
-    actions: "操作",
     empty: "沒有受管理的 worktrees。",
     restorable: "可還原",
     restore: "還原",

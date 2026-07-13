@@ -383,7 +383,6 @@ export const id: TranslationMap = {
   },
   worktrees: {
     newWorktree: "Worktree baru",
-    owner: "Pemilik",
     ownerManual: "Manual",
     ownerSession: "Sesi",
     ownerWorkboard: "Workboard",
@@ -404,10 +403,7 @@ export const id: TranslationMap = {
     cleanupSaveFailed: "Gagal menyimpan batas pembersihan.",
     name: "Nama",
     repo: "Repositori",
-    branch: "Branch",
-    status: "Status",
     lastActive: "Terakhir aktif",
-    actions: "Tindakan",
     empty: "Tidak ada worktree terkelola.",
     restorable: "Dapat dipulihkan",
     restore: "Pulihkan",

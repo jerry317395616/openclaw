@@ -384,7 +384,6 @@ export const uk: TranslationMap = {
   },
   worktrees: {
     newWorktree: "Новий worktree",
-    owner: "Власник",
     ownerManual: "Вручну",
     ownerSession: "Сесія",
     ownerWorkboard: "Workboard",
@@ -405,10 +404,7 @@ export const uk: TranslationMap = {
     cleanupSaveFailed: "Не вдалося зберегти обмеження очищення.",
     name: "Назва",
     repo: "Репозиторій",
-    branch: "Гілка",
-    status: "Статус",
     lastActive: "Остання активність",
-    actions: "Дії",
     empty: "Немає керованих worktrees.",
     restorable: "Можна відновити",
     restore: "Відновити",

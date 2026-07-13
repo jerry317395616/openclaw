@@ -333,7 +333,8 @@ class WorktreesPage extends OpenClawLightDomElement {
     try {
       const result = await client.request<WorktreesListResult>("worktrees.list", {});
       if (generation === this.loadGeneration && client === this.client) {
-        this.records = result.worktrees;
+        // Registry order is insertion order; recently used checkouts matter most.
+        this.records = result.worktrees.toSorted((a, b) => b.lastActiveAt - a.lastActiveAt);
       }
     } catch (error) {
       if (generation === this.loadGeneration && client === this.client) {
@@ -531,6 +532,48 @@ class WorktreesPage extends OpenClawLightDomElement {
     return html`<span>${t("worktrees.ownerManual")}</span>`;
   }
 
+  private renderRecord(record: WorktreeRecord) {
+    return html`
+      <div class="list-item worktrees-item">
+        <div class="list-main">
+          <div class="worktrees-item__head">
+            <span class="list-title">${record.name}</span>
+            ${record.removedAt
+              ? html`<span class="chip chip-warn">${t("worktrees.restorable")}</span>`
+              : html`<span class="chip chip-ok">${t("common.active")}</span>`}
+          </div>
+          <div class="list-sub" title=${record.path}>
+            <span title=${record.repoRoot}>${repoName(record.repoRoot)}</span>
+            <span class="worktrees-item__sep">·</span>
+            <span class="mono">${record.branch}</span>
+            <span class="worktrees-item__sep">·</span>
+            ${this.renderOwner(record)}
+          </div>
+        </div>
+        <div class="list-meta">
+          <div>${t("worktrees.lastActive")} ${formatRelativeTimestamp(record.lastActiveAt)}</div>
+          <div class="row" style="justify-content: flex-end; gap: 6px;">
+            ${record.removedAt
+              ? html`<button
+                  class="btn btn--sm"
+                  ?disabled=${this.operationPending}
+                  @click=${() => void this.restore(record)}
+                >
+                  ${t("worktrees.restore")}
+                </button>`
+              : html`<button
+                  class="btn btn--sm danger"
+                  ?disabled=${this.operationPending}
+                  @click=${() => void this.removeWorktree(record)}
+                >
+                  ${t("common.delete")}
+                </button>`}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
   private renderCreateForm() {
     if (!this.createOpen) {
       return nothing;
@@ -676,47 +719,10 @@ class WorktreesPage extends OpenClawLightDomElement {
         ${this.error
           ? html`<div class="callout danger" style="margin-top: 12px;">${this.error}</div>`
           : nothing}
-        <div class="table worktrees-table" style="margin-top: 16px;">
-          <div class="table-head">
-            <div>${t("worktrees.name")}</div>
-            <div>${t("worktrees.repo")}</div>
-            <div>${t("worktrees.branch")}</div>
-            <div>${t("worktrees.owner")}</div>
-            <div>${t("worktrees.status")}</div>
-            <div>${t("worktrees.lastActive")}</div>
-            <div>${t("worktrees.actions")}</div>
-          </div>
+        <div class="list worktrees-list" style="margin-top: 16px;">
           ${this.records.length === 0
-            ? html`<div class="muted" style="padding: 16px;">${t("worktrees.empty")}</div>`
-            : this.records.map(
-                (record) => html`
-                  <div class="table-row">
-                    <div>${record.name}</div>
-                    <div title=${record.repoRoot}>${repoName(record.repoRoot)}</div>
-                    <div>${record.branch}</div>
-                    <div>${this.renderOwner(record)}</div>
-                    <div>${record.removedAt ? t("worktrees.restorable") : t("common.active")}</div>
-                    <div>${formatRelativeTimestamp(record.lastActiveAt)}</div>
-                    <div class="row" style="gap: 8px;">
-                      ${record.removedAt
-                        ? html`<button
-                            class="btn btn--sm"
-                            ?disabled=${this.operationPending}
-                            @click=${() => void this.restore(record)}
-                          >
-                            ${t("worktrees.restore")}
-                          </button>`
-                        : html`<button
-                            class="btn btn--sm danger"
-                            ?disabled=${this.operationPending}
-                            @click=${() => void this.removeWorktree(record)}
-                          >
-                            ${t("common.delete")}
-                          </button>`}
-                    </div>
-                  </div>
-                `,
-              )}
+            ? html`<div class="muted">${t("worktrees.empty")}</div>`
+            : this.records.map((record) => this.renderRecord(record))}
         </div>
       </section>
     `;

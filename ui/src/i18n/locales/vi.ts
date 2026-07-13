@@ -385,7 +385,6 @@ export const vi: TranslationMap = {
   },
   worktrees: {
     newWorktree: "Worktree mới",
-    owner: "Chủ sở hữu",
     ownerManual: "Thủ công",
     ownerSession: "Phiên",
     ownerWorkboard: "Workboard",
@@ -406,10 +405,7 @@ export const vi: TranslationMap = {
     cleanupSaveFailed: "Không thể lưu các giới hạn dọn dẹp.",
     name: "Tên",
     repo: "Kho lưu trữ",
-    branch: "Nhánh",
-    status: "Trạng thái",
     lastActive: "Hoạt động lần cuối",
-    actions: "Hành động",
     empty: "Không có worktree được quản lý.",
     restorable: "Có thể khôi phục",
     restore: "Khôi phục",

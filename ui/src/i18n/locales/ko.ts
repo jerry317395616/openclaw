@@ -382,7 +382,6 @@ export const ko: TranslationMap = {
   },
   worktrees: {
     newWorktree: "새 worktree",
-    owner: "소유자",
     ownerManual: "수동",
     ownerSession: "세션",
     ownerWorkboard: "Workboard",
@@ -403,10 +402,7 @@ export const ko: TranslationMap = {
     cleanupSaveFailed: "정리 한도를 저장하지 못했습니다.",
     name: "이름",
     repo: "저장소",
-    branch: "브랜치",
-    status: "상태",
     lastActive: "마지막 활성",
-    actions: "작업",
     empty: "관리되는 worktree가 없습니다.",
     restorable: "복원 가능",
     restore: "복원",

@@ -383,7 +383,6 @@ export const pl: TranslationMap = {
   },
   worktrees: {
     newWorktree: "Nowy worktree",
-    owner: "Właściciel",
     ownerManual: "Ręcznie",
     ownerSession: "Sesja",
     ownerWorkboard: "Workboard",
@@ -404,10 +403,7 @@ export const pl: TranslationMap = {
     cleanupSaveFailed: "Nie udało się zapisać limitów czyszczenia.",
     name: "Nazwa",
     repo: "Repozytorium",
-    branch: "Gałąź",
-    status: "Status",
     lastActive: "Ostatnia aktywność",
-    actions: "Akcje",
     empty: "Brak zarządzanych worktree.",
     restorable: "Możliwe do przywrócenia",
     restore: "Przywróć",

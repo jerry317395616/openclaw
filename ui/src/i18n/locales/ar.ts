@@ -381,7 +381,6 @@ export const ar: TranslationMap = {
   },
   worktrees: {
     newWorktree: "شجرة عمل جديدة",
-    owner: "المالك",
     ownerManual: "يدوي",
     ownerSession: "الجلسة",
     ownerWorkboard: "Workboard",
@@ -402,10 +401,7 @@ export const ar: TranslationMap = {
     cleanupSaveFailed: "فشل حفظ حدود التنظيف.",
     name: "الاسم",
     repo: "المستودع",
-    branch: "الفرع",
-    status: "الحالة",
     lastActive: "آخر نشاط",
-    actions: "الإجراءات",
     empty: "لا توجد مساحات عمل مُدارة.",
     restorable: "قابل للاستعادة",
     restore: "استعادة",

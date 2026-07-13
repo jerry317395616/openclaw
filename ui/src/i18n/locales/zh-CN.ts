@@ -379,7 +379,6 @@ export const zh_CN: TranslationMap = {
   },
   worktrees: {
     newWorktree: "新建 worktree",
-    owner: "所有者",
     ownerManual: "手动",
     ownerSession: "会话",
     ownerWorkboard: "Workboard",
@@ -398,10 +397,7 @@ export const zh_CN: TranslationMap = {
     cleanupSaveFailed: "保存清理限制失败。",
     name: "名称",
     repo: "代码库",
-    branch: "分支",
-    status: "状态",
     lastActive: "上次活跃",
-    actions: "操作",
     empty: "没有托管的 worktree。",
     restorable: "可恢复",
     restore: "恢复",

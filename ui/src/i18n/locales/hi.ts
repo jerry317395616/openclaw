@@ -382,7 +382,6 @@ export const hi: TranslationMap = {
   },
   worktrees: {
     newWorktree: "नया worktree",
-    owner: "स्वामी",
     ownerManual: "मैन्युअल",
     ownerSession: "सत्र",
     ownerWorkboard: "वर्कबोर्ड",
@@ -403,10 +402,7 @@ export const hi: TranslationMap = {
     cleanupSaveFailed: "सफ़ाई की सीमाएँ सहेजना विफल रहा।",
     name: "नाम",
     repo: "Repository",
-    branch: "Branch",
-    status: "स्थिति",
     lastActive: "अंतिम सक्रिय",
-    actions: "कार्रवाइयाँ",
     empty: "कोई प्रबंधित worktrees नहीं हैं.",
     restorable: "पुनर्स्थापित करने योग्य",
     restore: "पुनर्स्थापित करें",

@@ -385,7 +385,6 @@ export const nl: TranslationMap = {
   },
   worktrees: {
     newWorktree: "Nieuwe worktree",
-    owner: "Eigenaar",
     ownerManual: "Handmatig",
     ownerSession: "Sessie",
     ownerWorkboard: "Workboard",
@@ -406,10 +405,7 @@ export const nl: TranslationMap = {
     cleanupSaveFailed: "Opslaan van opschoningslimieten is mislukt.",
     name: "Naam",
     repo: "Repository",
-    branch: "Branch",
-    status: "Status",
     lastActive: "Laatst actief",
-    actions: "Acties",
     empty: "Geen beheerde worktrees.",
     restorable: "Herstelbaar",
     restore: "Herstellen",

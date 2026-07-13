@@ -384,7 +384,6 @@ export const fa: TranslationMap = {
   },
   worktrees: {
     newWorktree: "worktree جدید",
-    owner: "مالک",
     ownerManual: "دستی",
     ownerSession: "جلسه",
     ownerWorkboard: "Workboard",
@@ -405,10 +404,7 @@ export const fa: TranslationMap = {
     cleanupSaveFailed: "ذخیره محدودیت‌های پاک‌سازی ناموفق بود.",
     name: "نام",
     repo: "مخزن",
-    branch: "شاخه",
-    status: "وضعیت",
     lastActive: "آخرین فعالیت",
-    actions: "اقدامات",
     empty: "هیچ worktree مدیریت‌شده‌ای وجود ندارد.",
     restorable: "قابل بازیابی",
     restore: "بازیابی",

@@ -388,7 +388,6 @@ export const ja_JP: TranslationMap = {
   },
   worktrees: {
     newWorktree: "新しいワークツリー",
-    owner: "所有者",
     ownerManual: "手動",
     ownerSession: "セッション",
     ownerWorkboard: "Workboard",
@@ -409,10 +408,7 @@ export const ja_JP: TranslationMap = {
     cleanupSaveFailed: "クリーンアップ制限の保存に失敗しました。",
     name: "名前",
     repo: "リポジトリ",
-    branch: "ブランチ",
-    status: "ステータス",
     lastActive: "最終アクティブ",
-    actions: "アクション",
     empty: "管理対象のワークツリーはありません。",
     restorable: "復元可能",
     restore: "復元",
