@@ -2467,10 +2467,7 @@ async function waitForWhatsAppChannelStable(gateway: WhatsAppQaGateway, accountI
 }
 
 async function listTarEntries(archivePath: string): Promise<string[]> {
-  const { stdout } = await runExec("tar", ["-tzf", archivePath], {
-    logOutput: false,
-    maxBuffer: 1024 * 1024,
-  });
+  const { stdout } = await runExec("tar", ["-tzf", archivePath], { logOutput: false });
   return normalizeStringEntries(stdout.split("\n"));
 }
 
@@ -2497,10 +2494,7 @@ async function unpackWhatsAppAuthArchive(params: {
   await fs.writeFile(archivePath, Buffer.from(params.archiveBase64, "base64"), { mode: 0o600 });
   const entries = await listTarEntries(archivePath);
   assertSafeArchiveEntries(entries);
-  await runExec("tar", ["-xzf", archivePath, "-C", authDir], {
-    logOutput: false,
-    maxBuffer: 1024 * 1024,
-  });
+  await runExec("tar", ["-xzf", archivePath, "-C", authDir], { logOutput: false });
   await fs.rm(archivePath, { force: true });
   if (params.clearSignalSessions === true) {
     await clearWhatsAppAuthSignalSessions(authDir);
