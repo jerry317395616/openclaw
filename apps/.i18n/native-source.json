@@ -13523,7 +13523,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 751,
+      "line": 757,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Run queued",
       "surface": "apple",
@@ -13531,7 +13531,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 753,
+      "line": 759,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Refresh History to follow the result.",
       "surface": "apple",
@@ -13539,7 +13539,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 754,
+      "line": 760,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "This run stays tracked until its exact result appears.",
       "surface": "apple",
@@ -13547,7 +13547,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 807,
+      "line": 813,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Run still pending",
       "surface": "apple",
@@ -13555,7 +13555,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 808,
+      "line": 814,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "The Gateway has not reported a result yet. Refresh History later.",
       "surface": "apple",
@@ -13563,7 +13563,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 821,
+      "line": 827,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Run finished",
       "surface": "apple",
@@ -13571,7 +13571,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 822,
+      "line": 828,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "History now shows the completed result.",
       "surface": "apple",
@@ -13579,7 +13579,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 826,
+      "line": 832,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Run skipped",
       "surface": "apple",
@@ -13587,7 +13587,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 827,
+      "line": 833,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "The Gateway skipped this run. History shows the result.",
       "surface": "apple",
@@ -13595,7 +13595,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 831,
+      "line": 837,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Run failed",
       "surface": "apple",
@@ -13603,7 +13603,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 832,
+      "line": 838,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "History shows the failure details.",
       "surface": "apple",
@@ -13611,7 +13611,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 836,
+      "line": 842,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Run result available",
       "surface": "apple",
@@ -13619,7 +13619,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 837,
+      "line": 843,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "History shows the Gateway result.",
       "surface": "apple",
@@ -13627,7 +13627,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 864,
+      "line": 867,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Deleting automation",
       "surface": "apple",
@@ -13635,7 +13635,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 885,
+      "line": 888,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Automation action failed",
       "surface": "apple",
@@ -13643,7 +13643,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 936,
+      "line": 939,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "This automation is not due yet.",
       "surface": "apple",
@@ -13651,7 +13651,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 937,
+      "line": 940,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "This automation is already running.",
       "surface": "apple",
@@ -13659,7 +13659,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 938,
+      "line": 941,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Gateway restart recovery is still in progress.",
       "surface": "apple",
@@ -13667,7 +13667,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 939,
+      "line": 942,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "This automation has an invalid configuration.",
       "surface": "apple",
@@ -13675,7 +13675,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 940,
+      "line": 943,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "The automation scheduler is stopped.",
       "surface": "apple",
@@ -13683,7 +13683,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 941,
+      "line": 944,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "The Gateway did not start this automation.",
       "surface": "apple",
@@ -13691,7 +13691,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 946,
+      "line": 949,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "not scheduled",
       "surface": "apple",
@@ -13699,7 +13699,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 1016,
+      "line": 1019,
       "path": "apps/ios/Sources/Design/AgentAutomationDetailScreen.swift",
       "source": "Could not track queued run",
       "surface": "apple",
@@ -13763,7 +13763,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 171,
+      "line": 175,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "This automation uses fields this app cannot edit safely.",
       "surface": "apple",
@@ -13771,7 +13771,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 172,
+      "line": 176,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Update the Gateway before saving automation changes from iOS.",
       "surface": "apple",
@@ -13779,7 +13779,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 173,
+      "line": 177,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "No automation changes to save.",
       "surface": "apple",
@@ -13787,7 +13787,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 174,
+      "line": 178,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Automation name is required.",
       "surface": "apple",
@@ -13795,7 +13795,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 176,
+      "line": 180,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Session target must be main, isolated, current, or session:<id>.",
       "surface": "apple",
@@ -13803,7 +13803,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 177,
+      "line": 181,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Wake mode must be now or next-heartbeat.",
       "surface": "apple",
@@ -13811,7 +13811,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 179,
+      "line": 183,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "The connected Gateway changed. Refresh Automations and try again.",
       "surface": "apple",
@@ -13819,7 +13819,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 181,
+      "line": 185,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "The Gateway changed after the request was sent. Check current state before retrying.",
       "surface": "apple",
@@ -13827,7 +13827,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 182,
+      "line": 186,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "The Gateway returned an unexpected automation response.",
       "surface": "apple",
@@ -13835,7 +13835,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 280,
+      "line": 284,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "One-time automations need an ISO time.",
       "surface": "apple",
@@ -13843,7 +13843,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 287,
+      "line": 291,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Interval must be a positive number of milliseconds.",
       "surface": "apple",
@@ -13851,7 +13851,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 291,
+      "line": 295,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Anchor must be a non-negative number of milliseconds.",
       "surface": "apple",
@@ -13859,7 +13859,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 299,
+      "line": 303,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Cron expression is required.",
       "surface": "apple",
@@ -13867,7 +13867,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 304,
+      "line": 308,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Stagger must be a non-negative number of milliseconds.",
       "surface": "apple",
@@ -13875,7 +13875,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 318,
+      "line": 322,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "On-exit automations need a command.",
       "surface": "apple",
@@ -13883,7 +13883,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 327,
+      "line": 331,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Changing schedule type is available in the Control UI.",
       "surface": "apple",
@@ -13891,7 +13891,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 348,
+      "line": 352,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "System event text is required.",
       "surface": "apple",
@@ -13899,7 +13899,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 355,
+      "line": 359,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Agent message is required.",
       "surface": "apple",
@@ -13907,7 +13907,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 373,
+      "line": 377,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Command arguments must be a JSON array of non-empty strings.",
       "surface": "apple",
@@ -13915,7 +13915,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 378,
+      "line": 382,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "The Gateway can change this command path but cannot clear it.",
       "surface": "apple",
@@ -13923,7 +13923,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 395,
+      "line": 399,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Changing action type is available in the Control UI.",
       "surface": "apple",
@@ -13931,7 +13931,7 @@
     },
     {
       "kind": "ui-localized-call",
-      "line": 402,
+      "line": 406,
       "path": "apps/ios/Sources/Design/AgentAutomationModels.swift",
       "source": "Could not encode automation changes.",
       "surface": "apple",
