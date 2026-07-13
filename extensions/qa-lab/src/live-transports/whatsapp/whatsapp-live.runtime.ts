@@ -1,9 +1,7 @@
 // Qa Lab plugin module implements whatsapp live behavior.
-import { execFile } from "node:child_process";
 import { randomUUID } from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
-import { promisify } from "node:util";
 import {
   startWhatsAppQaDriverSession,
   type WhatsAppQaDriverObservedMessage,
@@ -12,6 +10,7 @@ import {
 import { normalizeE164 } from "openclaw/plugin-sdk/account-resolution";
 import type { OpenClawConfig } from "openclaw/plugin-sdk/config-contracts";
 import { formatErrorMessage } from "openclaw/plugin-sdk/error-runtime";
+import { runExec } from "openclaw/plugin-sdk/process-runtime";
 import { normalizeStringEntries, uniqueStrings } from "openclaw/plugin-sdk/string-coerce-runtime";
 import { resolvePreferredOpenClawTmpDir } from "openclaw/plugin-sdk/temp-path";
 import { z } from "zod";
@@ -48,8 +47,6 @@ import {
   selectLiveTransportScenarios,
   type LiveTransportScenarioDefinition,
 } from "../shared/live-transport-scenarios.js";
-
-const execFileAsync = promisify(execFile);
 
 type WhatsAppQaRuntimeEnv = {
   driverAuthArchiveBase64: string;
@@ -2470,7 +2467,8 @@ async function waitForWhatsAppChannelStable(gateway: WhatsAppQaGateway, accountI
 }
 
 async function listTarEntries(archivePath: string): Promise<string[]> {
-  const { stdout } = await execFileAsync("tar", ["-tzf", archivePath], {
+  const { stdout } = await runExec("tar", ["-tzf", archivePath], {
+    logOutput: false,
     maxBuffer: 1024 * 1024,
   });
   return normalizeStringEntries(stdout.split("\n"));
@@ -2499,7 +2497,10 @@ async function unpackWhatsAppAuthArchive(params: {
   await fs.writeFile(archivePath, Buffer.from(params.archiveBase64, "base64"), { mode: 0o600 });
   const entries = await listTarEntries(archivePath);
   assertSafeArchiveEntries(entries);
-  await execFileAsync("tar", ["-xzf", archivePath, "-C", authDir], { maxBuffer: 1024 * 1024 });
+  await runExec("tar", ["-xzf", archivePath, "-C", authDir], {
+    logOutput: false,
+    maxBuffer: 1024 * 1024,
+  });
   await fs.rm(archivePath, { force: true });
   if (params.clearSignalSessions === true) {
     await clearWhatsAppAuthSignalSessions(authDir);
