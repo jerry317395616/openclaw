@@ -366,6 +366,7 @@ enum class GatewayMethod(
   ApprovalGet("approval.get"),
   ApprovalResolve("approval.resolve"),
   SessionsSearch("sessions.search"),
+  ModelsProbe("models.probe"),
 }
 
 enum class GatewayEvent(

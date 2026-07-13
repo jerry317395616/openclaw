@@ -33,6 +33,7 @@ export const ModelChoiceSchema = Type.Object(
         ]),
       ),
     ),
+    apiKeySupported: Type.Optional(Type.Boolean()),
   },
   { additionalProperties: false },
 );
@@ -252,6 +253,7 @@ export const AgentsFilesSetResultSchema = Type.Object(
 /** Model catalog request with optional visibility scope. */
 export const ModelsListParamsSchema = Type.Object(
   {
+    includeProviderCapabilities: Type.Optional(Type.Boolean()),
     view: Type.Optional(
       Type.Union([
         Type.Literal("default"),
@@ -268,6 +270,51 @@ export const ModelsListParamsSchema = Type.Object(
 export const ModelsListResultSchema = Type.Object(
   {
     models: Type.Array(ModelChoiceSchema),
+  },
+  { additionalProperties: false },
+);
+
+/** Runs a bounded live credential probe for one model provider. */
+export const ModelsProbeParamsSchema = Type.Object(
+  {
+    provider: NonEmptyString,
+    profileId: Type.Optional(NonEmptyString),
+    timeoutMs: Type.Optional(Type.Integer({ minimum: 1 })),
+  },
+  { additionalProperties: false },
+);
+
+export const AuthProbeStatusSchema = Type.Union([
+  Type.Literal("ok"),
+  Type.Literal("auth"),
+  Type.Literal("rate_limit"),
+  Type.Literal("billing"),
+  Type.Literal("timeout"),
+  Type.Literal("format"),
+  Type.Literal("unknown"),
+  Type.Literal("no_model"),
+]);
+
+/** Secret-free result for one provider credential target. */
+export const ModelsProbeTargetResultSchema = Type.Object(
+  {
+    profileId: Type.Optional(NonEmptyString),
+    label: NonEmptyString,
+    status: AuthProbeStatusSchema,
+    latencyMs: Type.Optional(Type.Integer({ minimum: 0 })),
+    error: Type.Optional(Type.String()),
+  },
+  { additionalProperties: false },
+);
+
+/** Provider-level live probe rollup plus per-credential results. */
+export const ModelsProbeResultSchema = Type.Object(
+  {
+    provider: NonEmptyString,
+    status: AuthProbeStatusSchema,
+    latencyMs: Type.Optional(Type.Integer({ minimum: 0 })),
+    error: Type.Optional(Type.String()),
+    results: Type.Array(ModelsProbeTargetResultSchema),
   },
   { additionalProperties: false },
 );
@@ -1121,6 +1168,10 @@ export type AgentsListResult = Static<typeof AgentsListResultSchema>;
 export type ModelChoice = Static<typeof ModelChoiceSchema>;
 export type ModelsListParams = Static<typeof ModelsListParamsSchema>;
 export type ModelsListResult = Static<typeof ModelsListResultSchema>;
+export type AuthProbeStatus = Static<typeof AuthProbeStatusSchema>;
+export type ModelsProbeParams = Static<typeof ModelsProbeParamsSchema>;
+export type ModelsProbeTargetResult = Static<typeof ModelsProbeTargetResultSchema>;
+export type ModelsProbeResult = Static<typeof ModelsProbeResultSchema>;
 export type SkillsStatusParams = Static<typeof SkillsStatusParamsSchema>;
 export type ToolsCatalogParams = Static<typeof ToolsCatalogParamsSchema>;
 export type ToolCatalogProfile = Static<typeof ToolCatalogProfileSchema>;

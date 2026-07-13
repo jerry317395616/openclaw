@@ -519,6 +519,14 @@ import {
   TerminalTextResultSchema,
   type ModelsListParams,
   ModelsListParamsSchema,
+  type AuthProbeStatus,
+  AuthProbeStatusSchema,
+  type ModelsProbeParams,
+  ModelsProbeParamsSchema,
+  type ModelsProbeResult,
+  ModelsProbeResultSchema,
+  type ModelsProbeTargetResult,
+  ModelsProbeTargetResultSchema,
   type NodeDescribeParams,
   NodeDescribeParamsSchema,
   type NodeEventParams,
@@ -1379,6 +1387,7 @@ export const validateChannelsLogoutParams = lazyCompile<ChannelsLogoutParams>(
   ChannelsLogoutParamsSchema,
 );
 export const validateModelsListParams = lazyCompile<ModelsListParams>(ModelsListParamsSchema);
+export const validateModelsProbeParams = lazyCompile<ModelsProbeParams>(ModelsProbeParamsSchema);
 export const validateSkillsStatusParams = lazyCompile<SkillsStatusParams>(SkillsStatusParamsSchema);
 export const validateToolsCatalogParams = lazyCompile<ToolsCatalogParams>(ToolsCatalogParamsSchema);
 export const validateToolsEffectiveParams = lazyCompile<ToolsEffectiveParams>(
@@ -1916,6 +1925,10 @@ export {
   PluginsUninstallParamsSchema,
   PluginsUninstallResultSchema,
   ModelsListParamsSchema,
+  AuthProbeStatusSchema,
+  ModelsProbeParamsSchema,
+  ModelsProbeResultSchema,
+  ModelsProbeTargetResultSchema,
   SkillsStatusParamsSchema,
   ToolsCatalogParamsSchema,
   ToolsEffectiveParamsSchema,
@@ -2220,6 +2233,10 @@ export type {
   PluginsSetEnabledResult,
   PluginsUninstallParams,
   PluginsUninstallResult,
+  AuthProbeStatus,
+  ModelsProbeParams,
+  ModelsProbeResult,
+  ModelsProbeTargetResult,
   SkillsStatusParams,
   ToolsCatalogParams,
   ToolsCatalogResult,
