@@ -458,6 +458,7 @@ export const ar: TranslationMap = {
     start: "بدء الجلسة",
     starting: "جارٍ البدء…",
     createFailed: "تعذّر إنشاء الجلسة.",
+    catalogUnavailable: "الجلسة المستهدفة غير متاحة.",
   },
   sessionsView: {
     deletePreservedWorktrees:

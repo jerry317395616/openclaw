@@ -461,6 +461,7 @@ export const fa: TranslationMap = {
     start: "شروع جلسه",
     starting: "در حال شروع…",
     createFailed: "امکان ایجاد نشست وجود نداشت.",
+    catalogUnavailable: "این هدف نشست در دسترس نیست.",
   },
   sessionsView: {
     deletePreservedWorktrees:

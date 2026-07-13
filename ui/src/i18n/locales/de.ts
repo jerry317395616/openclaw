@@ -464,6 +464,7 @@ export const de: TranslationMap = {
     start: "Sitzung starten",
     starting: "Wird gestartet…",
     createFailed: "Die Sitzung konnte nicht erstellt werden.",
+    catalogUnavailable: "Dieses Sitzungsziel ist nicht verfügbar.",
   },
   sessionsView: {
     deletePreservedWorktrees:

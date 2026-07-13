@@ -461,6 +461,7 @@ export const uk: TranslationMap = {
     start: "Почати сеанс",
     starting: "Запуск…",
     createFailed: "Не вдалося створити сеанс.",
+    catalogUnavailable: "Ця мета сеансу недоступна.",
   },
   sessionsView: {
     deletePreservedWorktrees:

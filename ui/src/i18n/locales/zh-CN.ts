@@ -454,6 +454,7 @@ export const zh_CN: TranslationMap = {
     start: "启动会话",
     starting: "正在启动…",
     createFailed: "无法创建会话。",
+    catalogUnavailable: "此会话目标不可用。",
   },
   sessionsView: {
     deletePreservedWorktrees:

@@ -463,6 +463,7 @@ export const ru: TranslationMap = {
     start: "Начать сессию",
     starting: "Запуск…",
     createFailed: "Не удалось создать сессию.",
+    catalogUnavailable: "Эта целевая сессия недоступна.",
   },
   sessionsView: {
     deletePreservedWorktrees:

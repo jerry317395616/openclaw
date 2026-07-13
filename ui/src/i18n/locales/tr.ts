@@ -463,6 +463,7 @@ export const tr: TranslationMap = {
     start: "Oturumu başlat",
     starting: "Başlatılıyor…",
     createFailed: "Oturum oluşturulamadı.",
+    catalogUnavailable: "Bu oturum hedefi kullanılamıyor.",
   },
   sessionsView: {
     deletePreservedWorktrees:

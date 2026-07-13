@@ -460,6 +460,7 @@ export const pl: TranslationMap = {
     start: "Rozpocznij sesję",
     starting: "Uruchamianie…",
     createFailed: "Nie udało się utworzyć sesji.",
+    catalogUnavailable: "Ten cel sesji jest niedostępny.",
   },
   sessionsView: {
     deletePreservedWorktrees:

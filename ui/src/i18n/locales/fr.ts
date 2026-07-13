@@ -466,6 +466,7 @@ export const fr: TranslationMap = {
     start: "Démarrer la session",
     starting: "Démarrage…",
     createFailed: "Impossible de créer la session.",
+    catalogUnavailable: "Cette cible de session est indisponible.",
   },
   sessionsView: {
     deletePreservedWorktrees:

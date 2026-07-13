@@ -462,6 +462,7 @@ export const nl: TranslationMap = {
     start: "Sessie starten",
     starting: "Starten…",
     createFailed: "Kan de sessie niet maken.",
+    catalogUnavailable: "Dit sessiedoel is niet beschikbaar.",
   },
   sessionsView: {
     deletePreservedWorktrees:

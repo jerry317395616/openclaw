@@ -462,6 +462,7 @@ export const vi: TranslationMap = {
     start: "Bắt đầu phiên",
     starting: "Đang bắt đầu…",
     createFailed: "Không thể tạo phiên.",
+    catalogUnavailable: "Mục tiêu phiên này không khả dụng.",
   },
   sessionsView: {
     deletePreservedWorktrees:

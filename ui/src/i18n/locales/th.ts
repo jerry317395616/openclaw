@@ -456,6 +456,7 @@ export const th: TranslationMap = {
     start: "เริ่มเซสชัน",
     starting: "กำลังเริ่ม…",
     createFailed: "ไม่สามารถสร้างเซสชันได้",
+    catalogUnavailable: "เป้าหมายเซสชันนี้ไม่พร้อมใช้งาน",
   },
   sessionsView: {
     deletePreservedWorktrees:

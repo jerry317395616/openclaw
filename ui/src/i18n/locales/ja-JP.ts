@@ -466,6 +466,7 @@ export const ja_JP: TranslationMap = {
     start: "セッションを開始",
     starting: "開始中…",
     createFailed: "セッションを作成できませんでした。",
+    catalogUnavailable: "このセッションのターゲットは利用できません。",
   },
   sessionsView: {
     deletePreservedWorktrees:

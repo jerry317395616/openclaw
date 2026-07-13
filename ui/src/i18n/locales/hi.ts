@@ -459,6 +459,7 @@ export const hi: TranslationMap = {
     start: "Session शुरू करें",
     starting: "शुरू हो रहा है…",
     createFailed: "Session नहीं बनाया जा सका।",
+    catalogUnavailable: "यह सत्र लक्ष्य अनुपलब्ध है।",
   },
   sessionsView: {
     deletePreservedWorktrees:

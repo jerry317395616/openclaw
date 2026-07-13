@@ -461,6 +461,7 @@ export const pt_BR: TranslationMap = {
     start: "Iniciar sessão",
     starting: "Iniciando…",
     createFailed: "Não foi possível criar a sessão.",
+    catalogUnavailable: "Este destino de sessão está indisponível.",
   },
   sessionsView: {
     deletePreservedWorktrees:
