@@ -32,6 +32,8 @@ describe("About responsive browser layout", () => {
           gatewayVersion: "2026.7.9",
           copyState: "idle",
           onCopyCommit: () => undefined,
+          clawdWaving: false,
+          onPokeClawd: () => undefined,
         }),
         container,
       );
