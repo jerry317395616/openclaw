@@ -553,21 +553,14 @@ class WorktreesPage extends OpenClawLightDomElement {
         <div class="list-meta">
           <div>${t("worktrees.lastActive")} ${formatRelativeTimestamp(record.lastActiveAt)}</div>
           <div class="row" style="justify-content: flex-end; gap: 6px;">
-            ${record.removedAt
-              ? html`<button
-                  class="btn btn--sm"
-                  ?disabled=${this.operationPending}
-                  @click=${() => void this.restore(record)}
-                >
-                  ${t("worktrees.restore")}
-                </button>`
-              : html`<button
-                  class="btn btn--sm danger"
-                  ?disabled=${this.operationPending}
-                  @click=${() => void this.removeWorktree(record)}
-                >
-                  ${t("common.delete")}
-                </button>`}
+            <button
+              class=${record.removedAt ? "btn btn--sm" : "btn btn--sm danger"}
+              ?disabled=${this.operationPending}
+              @click=${() =>
+                void (record.removedAt ? this.restore(record) : this.removeWorktree(record))}
+            >
+              ${record.removedAt ? t("worktrees.restore") : t("common.delete")}
+            </button>
           </div>
         </div>
       </div>
